@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pnuhselab.github.io/sitemap.xml
