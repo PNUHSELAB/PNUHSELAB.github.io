@@ -93,6 +93,10 @@ const Members = () => {
           name: "윤준식 (Joonsik Yoon)",
           interest: "인간공학",
           img: joonsikYoonPhoto
+        },
+        {
+          name: "백준원 (Junwon Baek)",
+          interest: "인간공학",
         }
       ]
     },
