@@ -9,6 +9,7 @@ import hyunjinLeePhoto from '../assets/hyunjin-lee.jpg';
 import siyoonParkPhoto from '../assets/siyoon-park.jpg';
 import joonsikYoonPhoto from '../assets/joonsik-yoon.jpg';
 import minseoKimPhoto from '../assets/minseo-kim.jpg';
+import junwonBaekPhoto from '../assets/junwon-baek.png';
 
 const Members = () => {
   const location = useLocation();
@@ -97,6 +98,7 @@ const Members = () => {
         {
           name: "백준원 (Junwon Baek)",
           interest: "인간공학",
+          img: junwonBaekPhoto
         }
       ]
     },
